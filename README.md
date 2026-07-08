@@ -18,6 +18,8 @@
 ### 1. Preparação do Banco de Dados (Supabase)
 Execute o script abaixo dentro do **SQL Editor** do seu painel Supabase para criar a estrutura e a tabela de fila de atendimento da lanchonete:
 
+Para o código completo é necessário solicitar a versão a atual.
+
 ```sql
 CREATE TABLE IF NOT EXISTS pedidos_loja (
     id SERIAL PRIMARY KEY,
